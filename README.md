@@ -1,8 +1,8 @@
 * **Languages:** Python, SQL, Java, R
-* **Data Processing & Orchestration:** Apache Spark (PySpark), Apache Airflow, Apache Kafka, dbt
-* **Data Platforms & Databases:** Snowflake, Google BigQuery, Microsoft Fabric, PostgreSQL, MongoDB, DuckDB
+* **Data Analysis & ML:** Pandas, NumPy, Scikit-learn, PyTorch
+* **Web & App Frameworks:** FastAPI, Angular, Streamlit
+* **Data Engineering:** Apache Spark (PySpark), Apache Airflow, Apache Kafka, dbt
+* **Databases & Warehouses:** Snowflake, Google BigQuery, Microsoft Fabric, PostgreSQL, MongoDB, DuckDB
 * **Cloud & DevOps:** Google Cloud (GCP), Microsoft Azure, Docker, Git, CI/CD
-* **Machine Learning & Data Science:** Pandas, NumPy, PyTorch, Scikit-learn
-* **Software Engineering & Web:** FastAPI, Angular, Streamlit
 * **BI & Analytics:** Tableau, Microsoft Power BI, Microsoft Excel
-* **Certifications:** AWS Certified Cloud Practitioner, Databricks Certified Data Engineer Associate
+* **Certifications:** [AWS Certified Cloud Practitioner](https://www.credly.com/badges/bba4abd9-81f5-4ed4-a6aa-f4015365b16c/linked_in_profile), [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/a02dda1d-38d4-4603-8807-9d2133eec2f2#acc.Hrl34Xas)
